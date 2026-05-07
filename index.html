@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KAIZE STORE</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:black;
+overflow:hidden;
+color:white;
+}
+
+/* background video */
+
+#bgvideo{
+position:fixed;
+right:0;
+bottom:0;
+min-width:100%;
+min-height:100%;
+object-fit:cover;
+z-index:-0;
+opacity:0.50;
+}
+
+/* dark overlay */
+
+.overlay{
+position:fixed;
+top:1;
+left:0;
+width:100%;
+height:100%;
+background:rgba(255, 249, 249, 0);
+z-index:-1;
+}
+
+/* container */
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+display:flex;
+align-items:center;
+gap:35px;
+
+padding:30px;
+border-radius:25px;
+
+animation:fade 1.5s ease;
+}
+
+/* left side */
+
+.left{
+text-align:center;
+}
+
+/* profile */
+
+.profile img{
+width:100px;
+height:100px;
+border-radius:50%;
+border:2px solid rgb(175, 44, 44);
+box-shadow:0 0 25px rgb(175, 0, 0);
+object-fit:cover;
+}
+
+/* username */
+
+.username{
+font-size:38px;
+font-weight:900;
+letter-spacing:1px;
+
+background:linear-gradient(to right,#ffffff,#ffcc70,#ffffff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+text-shadow:
+0 0 8px rgba(255,255,255,0.7),
+0 0 18px rgba(255,200,120,0.6);
+
+margin-top:15px;
+}
+
+/* bio */
+
+.bio{
+margin-top:5px;
+opacity:0.5;
+font-size:15px;
+}
+
+/* right side */
+
+.right{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+/* social links */
+
+.links a{
+display:flex;
+align-items:center;
+justify-content:center;
+
+width:240px;
+padding:14px;
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+
+background:rgba(255, 254, 255, 0.04);
+
+border:1px solid rgba(255, 255, 255, 0);
+
+backdrop-filter:blur(3px);
+-webkit-backdrop-filter:blur(2px);
+
+border-radius:50px;
+
+transition:0.35s;
+
+box-shadow:0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+/* hover */
+
+.links a:hover{
+transform:scale(1.05);
+background:rgba(255, 228, 228, 0.18);
+box-shadow:0 0 20px white;
+}
+
+/* footer */
+
+.footer{
+position:fixed;
+bottom:12px;
+width:100%;
+text-align:center;
+font-size:11px;
+opacity:0.7;
+}
+
+/* animation */
+
+@keyframes glow{
+
+from{
+opacity:1;
+transform:translate(50%,40%);
+}
+
+to{
+opacity:1;
+transform:translate(10%,-50%);
+}
+
+}
+
+/* mobile */
+
+@media(max-width: 65px){
+
+.container{
+flex-direction:column;
+width:90%;
+padding:20px;
+}
+
+.links a{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- background video -->
+
+<video autoplay muted loop id="bgvideo">
+<source src="bg.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- sound -->
+
+<audio autoplay loop>
+<source src="sound.mp3" type="audio/mp3">
+</audio>
+
+<!-- container -->
+
+<div class="container">
+
+<!-- left -->
+
+<div class="left">
+
+<div class="profile">
+<img src="profile.png">
+</div>
+
+<div class="username">KAIZE </div>
+
+<div class="bio">
+thank for spp kaize store
+</div>
+
+</div>
+
+<!-- right -->
+
+<div class="right links">
+
+<a href="https://t.me/Kenzy_storeRB">
+📢 Telegram Channel
+</a>
+
+<a href="https://t.me/Kenzy_Onlinestore">
+💬 Telegram
+</a>
+
+<a href="https://demotool-kappa.vercel.app/">
+🎮 TOOL
+</a>
+
+<a href=" ">
+🎮 Cooming soon
+</a>
+
+<a href="https://authgo.pro/kaize-storerb">
+🌐 SHOP WEB
+</a>
+
+</div>
+
+</div>
+
+<!-- footer -->
+
+<div class="footer">
+✨ 
+</div>
+
+</body>
+</html>
